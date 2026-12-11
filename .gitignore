@@ -1,0 +1,5 @@
+data/
+.venv
+*.duckdb
+.ipynb_checkpoints/
+.python-version
